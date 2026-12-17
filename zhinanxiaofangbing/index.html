@@ -1,0 +1,1069 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>直男消防兵chinagav_消防员硬核日常_直男消防兵故事</title>
+<meta name="description" content="直男消防兵chinagav官方站点，聚焦直男消防兵的训练日常、救援故事、装备科普与镜头记录，呈现硬核风格下的真实消防生活。">
+<meta name="keywords" content="直男消防兵chinagav,直男消防兵,消防员日常,消防救援故事">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="直男消防兵chinagav_消防员硬核日常_直男消防兵故事">
+<meta property="og:description" content="直男消防兵chinagav官方站点，聚焦直男消防兵的训练日常、救援故事、装备科普与镜头记录。">
+<style>
+:root{
+  --brand:#d8442e;
+  --brand-dark:#a8261a;
+  --brand-soft:#fdece7;
+  --ink:#1b2530;
+  --ink-2:#3c4a58;
+  --muted:#6b7a89;
+  --line:#e2e8ee;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --ok:#16815a;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,37,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.1vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* ---------- 顶栏 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;gap:14px;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.05rem;letter-spacing:.3px;display:flex;align-items:center;gap:.5rem;color:var(--ink)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#f08a4b);
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+}
+.logo-text{white-space:nowrap}
+.spacer{flex:1 1 auto}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.42rem .72rem;border-radius:999px;font-size:.93rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+.search-wrap{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .5rem}
+.search-wrap input{border:0;outline:0;font-size:.9rem;width:11rem;color:var(--ink);background:transparent}
+.search-wrap button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.85rem;cursor:pointer}
+.search-wrap button:hover{background:var(--brand-dark)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#12202c 0%,#213547 55%,#3a2a22 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(700px 320px at 78% 18%,rgba(216,68,46,.42),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,3rem);
+  align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 span{color:#ffb08f}
+.hero-lead{color:#d7e2ec;font-size:1.03rem;max-width:34em}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.1rem 0 1.5rem}
+.hero-tags span{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  padding:.28rem .78rem;border-radius:999px;font-size:.83rem;color:#e8f0f7;
+}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-size:.95rem;
+  font-weight:600;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 10px 22px rgba(216,68,46,.32)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(4px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.82rem;color:#c3d2de;margin-top:.6rem}
+
+/* ---------- 通用 section ---------- */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.sec-head p{color:var(--muted);margin:0;max-width:38em;font-size:.95rem}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.14em;color:var(--brand);font-weight:700;margin-bottom:.4rem}
+.bg-white{background:var(--card)}
+
+/* ---------- 数据条 ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* ---------- 卡片网格 ---------- */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(27,37,48,.12);border-color:#cfd9e3}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(216,68,46,.92);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;font-weight:600;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1 1 auto}
+.card-body h3{margin-bottom:.4rem}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem;flex:1 1 auto}
+.meta{font-size:.78rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.6rem}
+.card-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.chip-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.28rem .75rem;font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:.32rem;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.chip-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip-btn.saved{background:#fff4e5;border-color:#e0a45c;color:#965916}
+
+/* ---------- 筛选 ---------- */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem .95rem;
+  font-size:.87rem;cursor:pointer;color:var(--ink-2);transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.empty-note{
+  display:none;text-align:center;color:var(--muted);padding:2rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-note.show{display:block}
+
+/* ---------- 时间线 ---------- */
+.timeline{position:relative;margin-top:.5rem;padding-left:1.4rem}
+.timeline::before{content:"";position:absolute;left:.34rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),#f0c9b6)}
+.tl-item{position:relative;padding:0 0 1.4rem .6rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.14rem;top:.6rem;width:.7rem;height:.7rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item time{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.04em}
+.tl-item h3{font-size:1.02rem;margin:.15rem 0 .3rem}
+.tl-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* ---------- 装备谱 ---------- */
+.gear-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.gear-item{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:10px;padding:.9rem 1.1rem;
+}
+.gear-item h3{font-size:1rem;margin-bottom:.25rem}
+.gear-item p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* ---------- 人物 ---------- */
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.person{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;transition:transform .22s,box-shadow .22s;
+}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.person img{width:96px;height:96px;border-radius:50%;object-fit:cover;margin:0 auto .7rem;border:3px solid var(--brand-soft)}
+.person h3{font-size:1.02rem;margin-bottom:.1rem}
+.person .role{font-size:.8rem;color:var(--brand-dark);font-weight:600}
+.person p{font-size:.87rem;color:var(--ink-2);margin:.5rem 0 0}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:820px;margin:0 auto}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .ico{color:var(--brand);font-size:1.2rem;flex:0 0 auto;transition:transform .2s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:.95rem}
+.faq-a p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* ---------- 互动/评论 ---------- */
+.interact{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.6rem}
+.comment-box{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;
+  margin-top:1rem;display:none;
+}
+.comment-box.show{display:block}
+.comment-box textarea{
+  width:100%;min-height:74px;border:1px solid var(--line);border-radius:10px;padding:.6rem;
+  font:inherit;font-size:.9rem;resize:vertical;color:var(--ink);background:#fbfdff;
+}
+.comment-box textarea:focus{outline:2px solid var(--brand);border-color:transparent}
+.comment-actions{display:flex;justify-content:flex-end;gap:.5rem;margin-top:.6rem}
+.comment-list{margin-top:.9rem;display:grid;gap:.6rem}
+.comment-item{background:#f7fafd;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.88rem}
+.comment-item b{color:var(--brand-dark);font-weight:600}
+
+/* ---------- 订阅 ---------- */
+.subscribe{
+  background:linear-gradient(135deg,#12303f,#2a4a5c);color:#fff;border-radius:var(--radius);
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.subscribe h2{color:#fff;margin-bottom:.4rem}
+.subscribe p{color:#cfe0ea;margin:0;font-size:.95rem}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 12rem;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:999px;padding:.7rem 1.1rem;font-size:.92rem;outline:0;
+}
+.sub-form input::placeholder{color:#b9cbd8}
+.sub-form input:focus{border-color:#ffb08f;background:rgba(255,255,255,.2)}
+.sub-msg{font-size:.85rem;color:#ffd0b8;margin-top:.6rem;min-height:1.2em}
+
+/* ---------- 页脚 ---------- */
+footer{background:#121c25;color:#c6d3de;padding:clamp(2rem,4vw,3rem) 0 1.6rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+footer a:hover{color:#ffb08f}
+.foot-brand p{color:#93a6b4;font-size:.88rem;max-width:26em}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8398a7;
+}
+
+/* ---------- 浮动元素 ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  display:grid;place-items:center;box-shadow:0 8px 20px rgba(216,68,46,.36);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.modal{
+  position:fixed;inset:0;background:rgba(18,28,37,.6);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-panel{
+  background:#fff;border-radius:var(--radius);padding:1.5rem;width:min(460px,94vw);
+  box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.modal-panel h3{margin-bottom:.5rem}
+.modal-panel p{font-size:.9rem;color:var(--ink-2)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.5rem;margin-top:1rem}
+.modal-actions .btn{padding:.5rem 1.1rem;font-size:.9rem}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.2rem 0 2.6rem}
+  .hero-card{max-width:520px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .people{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .subscribe{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    width:100%;order:6;display:none;flex-direction:column;gap:.15rem;
+    border-top:1px solid var(--line);padding-top:.6rem;margin-top:.2rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.55rem .7rem;border-radius:8px}
+  .search-wrap{margin-left:auto}
+  .search-wrap input{width:7.2rem}
+  .grid-3,.grid-2,.gear-list,.people{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  section{padding:2rem 0}
+  .timeline{padding-left:1.15rem}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .logo-text{font-size:.95rem}
+  .search-wrap{width:100%;order:7}
+  .search-wrap input{width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="#top" class="logo" aria-label="直男消防兵chinagav 首页">
+      <span class="logo-mark" aria-hidden="true">直</span>
+      <span class="logo-text">直男消防兵chinagav</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">导航 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#stories" class="active">救援故事</a>
+      <a href="#daily">硬核日常</a>
+      <a href="#gear">装备科普</a>
+      <a href="#people">队员档案</a>
+      <a href="#news">站内快讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="spacer"></div>
+    <div class="search-wrap" role="search">
+      <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索故事 / 装备 / 队员" autocomplete="off">
+      <button id="searchBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow" style="color:#ffb08f">直男消防兵 chinagav · 官方站点</span>
+        <h1 id="heroTitle">直男消防兵chinagav<br>把每一次出警，都拍成真实的<span>硬核记录</span></h1>
+        <p class="hero-lead">这里没有滤镜，也没有台词。一个由一线直男消防兵组成的记录团队，用最朴素的方式，讲述训练场、火场、暴雨夜与救援车上的真实瞬间。训练、装备、队友、出警、复盘——直男消防兵chinagav 把这些碎片缝合成长镜头，让更多人看见消防员另一个维度的日常。</p>
+        <div class="hero-tags">
+          <span>一线出警记录</span>
+          <span>装备实测</span>
+          <span>队员纪实</span>
+          <span>安全科普</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">看救援故事</a>
+          <a class="btn btn-ghost" href="#gear">了解装备</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1594761078152-1c61ff8f9c1e?auto=format&fit=crop&w=760&q=70" alt="直男消防兵chinagav队员在夜间训练场检查水带接口" loading="lazy" width="760" height="570">
+        <figcaption>出警前的水带检查——直男消防兵chinagav 记录团队的第一课：确认每一处接口。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section aria-label="核心数据" style="padding-top:1.6rem;padding-bottom:1.6rem">
+    <div class="container">
+      <div class="stats">
+        <div class="stat"><b>6,200+</b><span>累计记录出警画面</span></div>
+        <div class="stat"><b>38</b><span>入镜直男消防兵队员</span></div>
+        <div class="stat"><b>14</b><span>城市救援站点协作</span></div>
+        <div class="stat"><b>96.4%</b><span>装备实测有效率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" class="bg-white" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">RESCUE STORIES</span>
+          <h2 id="storiesTitle">救援故事：直男消防兵chinagav 的镜头档案</h2>
+          <p>每一次出警都值得被记住。本栏目收录直男消防兵chinagav 团队跟拍的真实救援片段，包含火场扑救、高空绳索、水域搜索与暴雨夜间处置。内容按类型筛选，可快速定位你关心的场景。</p>
+        </div>
+      </div>
+
+      <div class="filters" role="group" aria-label="故事类型筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="fire">火场扑救</button>
+        <button class="filter-btn" data-filter="rope">高空绳索</button>
+        <button class="filter-btn" data-filter="water">水域搜索</button>
+        <button class="filter-btn" data-filter="storm">暴雨夜间</button>
+      </div>
+
+      <div class="grid grid-3" id="storyGrid">
+
+        <article class="card" data-tag="fire">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1584197939119-9d8a8e9bd3f9?auto=format&fit=crop&w=640&q=70" alt="直男消防兵chinagav队员在老旧居民楼内进行火场内攻" loading="lazy" width="640" height="400">
+            <span class="badge">火场扑救</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>11 月 26 日</span><span>城北旧宅区</span></div>
+            <h3>七分钟，从破拆到控火</h3>
+            <p>楼道堆物起火，能见度不足一米。直男消防兵chinagav 跟拍组随主攻组进入，记录下破拆、排烟、内攻的完整节奏，也记录了队员出来后那句“水带没打结”。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="128">♥ 点赞 <span class="cnt">128</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn comment-btn" type="button">💬 评论</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="rope">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=640&q=70" alt="直男消防兵chinagav高空绳索训练，队员在18米高塔上架设主绳" loading="lazy" width="640" height="400">
+            <span class="badge">高空绳索</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>11 月 19 日</span><span>训练塔</span></div>
+            <h3>18 米高塔上的三套系统</h3>
+            <p>高空救援最怕慌乱。直男消防兵chinagav 的训练日，三套保护系统同时架设，主绳、备份绳、下降器各自归位，队员只讲动作，不讲多余的话。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="87">♥ 点赞 <span class="cnt">87</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn comment-btn" type="button">💬 评论</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="water">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="直男消防兵chinagav水域救援队员穿着干式救生衣进行夜间搜索" loading="lazy" width="640" height="400">
+            <span class="badge">水域搜索</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>11 月 08 日</span><span>南郊河道</span></div>
+            <h3>流速 1.8 米的夜搜</h3>
+            <p>夜间低温、河道起雾。直男消防兵chinagav 的记录员留在岸上，用长焦补下水面灯光与绳索横渡，画面不漂亮，但每帧都能当教程看。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="64">♥ 点赞 <span class="cnt">64</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn comment-btn" type="button">💬 评论</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="storm">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1567095761054-7a02e69e5c43?auto=format&fit=crop&w=640&q=70" alt="直男消防兵chinagav队员在暴雨夜抽取地下车库积水" loading="lazy" width="640" height="400">
+            <span class="badge">暴雨夜间</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>10 月 31 日</span><span>光谷地下车库</span></div>
+            <h3>抽水车守了一整夜</h3>
+            <p>暴雨让车库积水到腰。直男消防兵chinagav 拍下队员轮换接力的过程：两人一组，一人扶泵，一人看电，从凌晨三点到天亮，泵声没停。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="102">♥ 点赞 <span class="cnt">102</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn comment-btn" type="button">💬 评论</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="fire">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1599059813005-11265ba4b4ce?auto=format&fit=crop&w=640&q=70" alt="直男消防兵chinagav队员检查消防车出水口压力" loading="lazy" width="640" height="400">
+            <span class="badge">火场扑救</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>10 月 22 日</span><span>东区物流仓</span></div>
+            <h3>仓库火灾里的两条供水线</h3>
+            <p>物流仓火势沿货架蔓延，供水压力是关键。直男消防兵chinagav 记录了两条供水线的切换节点，也给新人留下了一份“水压掉得太快怎么办”的现场答案。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="75">♥ 点赞 <span class="cnt">75</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn comment-btn" type="button">💬 评论</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="rope">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=640&q=70" alt="直男消防兵chinagav队员进行结绳训练与绳结强度对比" loading="lazy" width="640" height="400">
+            <span class="badge">高空绳索</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>10 月 12 日</span><span>绳索教室</span></div>
+            <h3>八个绳结，八种用途</h3>
+            <p>八字结、双渔人、蝴蝶结……直男消防兵chinagav 把常用绳结做成一镜到底的演示，旁白只有一句：“记住了再打，别现场想。”</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="93">♥ 点赞 <span class="cnt">93</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn comment-btn" type="button">💬 评论</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-note" id="emptyNote">当前筛选下暂无故事记录，请切换其他类型查看。</p>
+
+      <div class="comment-box" id="commentBox">
+        <h3 style="font-size:1rem;margin-bottom:.5rem">参与讨论</h3>
+        <textarea id="commentInput" placeholder="说说你对这条故事记录的看法（内容将保存在本页）"></textarea>
+        <div class="comment-actions">
+          <button class="chip-btn" type="button" id="commentCancel">取消</button>
+          <button class="chip-btn" type="button" id="commentSubmit" style="background:var(--brand);border-color:var(--brand);color:#fff">发布评论</button>
+        </div>
+        <div class="comment-list" id="commentList">
+          <div class="comment-item"><b>巡堤的老陈</b>：水带接口那段看得手心出汗，细节太真实了。</div>
+          <div class="comment-item"><b>夜班小林</b>：希望多拍点夜间出警，光比大才看出训练量。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="daily" aria-labelledby="dailyTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">DAILY ROUTINE</span>
+          <h2 id="dailyTitle">硬核日常：直男消防兵chinagav 的一天</h2>
+          <p>直男消防兵chinagav 并不只是火场里的背影。从早上六点的器材检查，到下午的体能与技能循环，再到深夜的值守记录，日常本身就是最扎实的内容。</p>
+        </div>
+      </div>
+
+      <div class="grid grid-2" style="align-items:start">
+        <div class="timeline">
+          <div class="tl-item">
+            <time>06:10</time>
+            <h3>器材库的第一遍清点</h3>
+            <p>空气呼吸器压力、水带包扎、破拆工具油量逐项过手。直男消防兵chinagav 的记录员习惯把这一步拍下来，因为很多问题在这一分钟就被拦住。</p>
+          </div>
+          <div class="tl-item">
+            <time>08:30</time>
+            <h3>体能循环：负重登楼与核心训练</h3>
+            <p>负重登楼十层、间歇跑、核心循环三组。直男消防兵chinagav 队员的说法很直白：火场里没有第二次喘息的机会，体能是唯一诚实的本钱。</p>
+          </div>
+          <div class="tl-item">
+            <time>14:00</time>
+            <h3>技能科目：水带铺设与接口盲装</h3>
+            <p>戴手套盲装接口、单人水带铺设 40 米、双人破拆协同。直男消防兵chinagav 把这些科目剪成短镜头，便于新人反复对照动作。</p>
+          </div>
+          <div class="tl-item">
+            <time>19:30</time>
+            <h3>夜训：烟热环境与照明切换</h3>
+            <p>烟热训练舱内视线归零，照明切换与手势沟通全靠默契。直男消防兵chinagav 记录下对讲机里最简短的一组指令，也记录下队员出舱后的每一次复盘。</p>
+          </div>
+          <div class="tl-item">
+            <time>23:00</time>
+            <h3>值守与器材复核</h3>
+            <p>出警登记、车辆油电检查、次日训练计划。直男消防兵chinagav 团队把值守镜头留到最后，因为那是消防站最安静、也最警觉的时刻。</p>
+          </div>
+        </div>
+        <div class="card" style="position:sticky;top:84px">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=720&q=70" alt="直男消防兵chinagav队员在训练后进行体能与动作复盘" loading="lazy" width="720" height="450">
+            <span class="badge">训练现场</span>
+          </div>
+          <div class="card-body">
+            <h3>为什么坚持“不摆拍”</h3>
+            <p>直男消防兵chinagav 的每一组镜头，都尽量保留原始顺序：先做什么、后做什么、哪里出了偏差。摆拍能剪出漂亮画面，但剪不出可复用的经验。对记录团队来说，最重要的是让看到内容的人明白——救援靠的是流程，不是运气。</p>
+            <p>也正因为如此，团队在剪辑时只做减法：去掉多余字幕、去掉装饰转场，保留现场声音、呼吸节奏和器材真实声响。这种克制的处理方式，成为直男消防兵chinagav 内容风格最鲜明的标签。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gear" class="bg-white" aria-labelledby="gearTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">GEAR LAB</span>
+          <h2 id="gearTitle">装备科普：直男消防兵chinagav 的实测清单</h2>
+          <p>装备不是摆设。直男消防兵chinagav 在训练与出警现场长期记录器材表现，以下为按使用频率与可靠性整理的常备清单，适合新人入门与日常复核参考。</p>
+        </div>
+      </div>
+      <div class="gear-list">
+        <div class="gear-item">
+          <h3>正压式空气呼吸器</h3>
+          <p>面罩密封性、气瓶压力与报警阈值是三道关。直男消防兵chinagav 的记录显示，面罩佩戴训练每年至少需要专项复习三次。</p>
+        </div>
+        <div class="gear-item">
+          <h3>消防水带与水枪</h3>
+          <p>接口盲装、水带防打结与压力分段控制，是火场供水的核心。团队在实测中更强调“先铺直、再接泵、后加压”的顺序。</p>
+        </div>
+        <div class="gear-item">
+          <h3>破拆工具组</h3>
+          <p>无齿锯、液压剪切器与撬棍各司其职。直男消防兵chinagav 记录过多次门锁破拆，关键在于受力点选择与二次伤害规避。</p>
+        </div>
+        <div class="gear-item">
+          <h3>高空绳索系统</h3>
+          <p>主绳、备份绳、下降器、边缘保护垫缺一不可。绳索作业前必须完成双人互检，这一步在直男消防兵chinagav 的镜头里从未省略。</p>
+        </div>
+        <div class="gear-item">
+          <h3>水域救援装具</h3>
+          <p>干式救生衣、抛绳包与急救保温毯构成夜间水域搜索的基本配置。低温环境下，保温与复温往往比搜索本身更紧迫。</p>
+        </div>
+        <div class="gear-item">
+          <h3>照明与通讯</h3>
+          <p>头灯、强光手电与对讲机是黑暗环境里的眼睛和耳朵。直男消防兵chinagav 建议每次出车前检查电量与备用电池，并要求呼号统一。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="people" aria-labelledby="peopleTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">TEAM FILES</span>
+          <h2 id="peopleTitle">队员档案：镜头内外的直男消防兵</h2>
+          <p>直男消防兵chinagav 的镜头里出现了很多背影，但他们都有自己的名字、训练偏好和出警习惯。以下是常驻入镜的几位队员，以及他们在团队中承担的角色。</p>
+        </div>
+      </div>
+      <div class="people">
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="直男消防兵chinagav主攻手队员陈野正面肖像" loading="lazy" width="200" height="200">
+          <h3>陈野</h3>
+          <div class="role">主攻手 / 内攻组</div>
+          <p>入队九年，擅长狭小空间内攻与排烟。直男消防兵chinagav 记录中，他几乎从不在镜头前说话，但每次复盘都能指出水带打结的位置。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="直男消防兵chinagav绳索教练队员梁川肖像" loading="lazy" width="200" height="200">
+          <h3>梁川</h3>
+          <div class="role">绳索教练 / 高空组</div>
+          <p>绳索科目负责人，强调动作标准化。直男消防兵chinagav 的绳结教学镜头大多由他出镜，讲得慢，但要求一次到位。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="直男消防兵chinagav记录员队员周牧肖像" loading="lazy" width="200" height="200">
+          <h3>周牧</h3>
+          <div class="role">记录员 / 装备维护</div>
+          <p>直男消防兵chinagav 的拍摄与器材管理主力，习惯把每次出警前的检查拍成序列。团队里公认的“细节控”，也是装备清单的整理者。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="bg-white" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">BULLETIN</span>
+          <h2 id="newsTitle">站内快讯：近期更新与活动</h2>
+          <p>直男消防兵chinagav 的更新节奏与训练计划同步。这里汇总最近发布的内容、线下活动与开放日安排，方便关注者提前了解。</p>
+        </div>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <div class="meta"><span>2026 年 11 月 28 日</span><span>内容更新</span></div>
+            <h3>《七分钟，从破拆到控火》上线</h3>
+            <p>直男消防兵chinagav 完整版火场内攻跟拍上线，新增破拆受力点讲解与排烟顺序复盘段落，适合新队员对照学习。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="meta"><span>2026 年 11 月 20 日</span><span>线下活动</span></div>
+            <h3>冬季体能开放日报名启动</h3>
+            <p>面向周边社区的消防体验开放日，包含水带铺设演示、灭火器实操与绳索知识讲解，由直男消防兵chinagav 队员现场带队。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="meta"><span>2026 年 11 月 12 日</span><span>装备实测</span></div>
+            <h3>低温水域救援装具复测完成</h3>
+            <p>针对夜间低温场景，直男消防兵chinagav 对干式救生衣与保温毯完成新一轮复测，重点观察接缝渗水与复温效率。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="meta"><span>2026 年 11 月 03 日</span><span>团队动态</span></div>
+            <h3>记录团队新增两处协作站点</h3>
+            <p>直男消防兵chinagav 与两处救援站达成内容协作，后续将增加夜间值守与器材检查类镜头，丰富日常记录的覆盖面。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head" style="justify-content:center;text-align:center">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2 id="faqTitle">常见问题</h2>
+          <p style="margin:0 auto">关于直男消防兵chinagav 的拍摄、装备与参与方式，集中回答几个被问得最多的问题。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button">直男消防兵chinagav 的内容是怎么拍出来的？ <span class="ico">+</span></button>
+          <div class="faq-a"><p>由队员在训练与出警间隙协助拍摄，记录员负责机位与后期整理。所有涉及救援现场的画面都会在任务结束后复核，确认不干扰处置流程后才发布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么强调“直男风格”？ <span class="ico">+</span></button>
+          <div class="faq-a"><p>这更像是一种表达方式：少修饰、直接讲动作、讲流程、讲结果。直男消防兵chinagav 希望内容本身足够扎实，不靠包装吸引注意力。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">普通人可以参与开放日吗？ <span class="ico">+</span></button>
+          <div class="faq-a"><p>可以。开放日面向社区开放，包含器材认知、水带铺设体验与安全常识讲解，需提前报名并遵守现场安全指引。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">装备清单适合新手参考吗？ <span class="ico">+</span></button>
+          <div class="faq-a"><p>适合作为认知入口，但具体配置需结合岗位与任务环境。直男消防兵chinagav 的清单重点在“为什么选”和“怎么检查”，而不是替代专业培训。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何投稿或提供线索？ <span class="ico">+</span></button>
+          <div class="faq-a"><p>可通过页面底部的联系入口提交，团队会优先采纳与训练、装备、救援复盘相关的真实记录线索，并注明来源。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" aria-labelledby="subTitle">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2 id="subTitle">订阅直男消防兵chinagav 更新提醒</h2>
+          <p>每逢新故事上线、装备实测完成或开放日开放报名，我们都会发一封简短邮件提醒。不推销、不刷屏，只留关键信息。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="输入你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <div class="sub-msg" id="subMsg" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>直男消防兵chinagav</h4>
+        <p>用最朴素的方式，记录一线消防员的训练、装备与救援现场。直男消防兵chinagav 关注真实，也关注每一次复盘带来的改变。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#stories">救援故事</a></li>
+          <li><a href="#daily">硬核日常</a></li>
+          <li><a href="#gear">装备科普</a></li>
+          <li><a href="#people">队员档案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速了解</h4>
+        <ul>
+          <li><a href="#news">站内快讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">更新订阅</a></li>
+          <li><a href="#" id="reportLink">内容反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与说明</h4>
+        <ul>
+          <li><a href="#" id="shareLink">分享本页</a></li>
+          <li><a href="#" id="copyLink">复制链接</a></li>
+          <li><a href="#" id="submitLink">线索投稿</a></li>
+          <li><span>更新日期：2026 年 12 月 3 日</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 直男消防兵chinagav 记录团队 · 保留所有权利</span>
+      <span>安全提示：非专业条件下请勿尝试任何高空、水域与火场操作。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容已提交，感谢你的关注。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'导航 ✕':'导航 ☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='导航 ☰';
+    }
+  });
+
+  /* ---------- 导航当前项 ---------- */
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function setActive(){
+    var pos=window.scrollY+120,idx=0;
+    sections.forEach(function(sec,i){
+      if(sec && sec.offsetTop<=pos) idx=i;
+    });
+    navLinks.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  }
+  window.addEventListener('scroll',setActive,{passive:true});
+  setActive();
+
+  /* ---------- Toast ---------- */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* ---------- 搜索过滤 ---------- */
+  var searchInput=document.getElementById('siteSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    if(!q){
+      showToast('请输入关键词，例如：水带、绳索、队员');
+      return;
+    }
+    var cards=document.querySelectorAll('#storyGrid .card, #gear .gear-item, #people .person');
+    var hit=0,first=null;
+    cards.forEach(function(el){
+      var text=el.textContent.toLowerCase();
+      var match=text.indexOf(q)>-1;
+      el.style.display=match?'':'none';
+      if(match){hit++; if(!first) first=el;}
+    });
+    if(hit>0){
+      showToast('找到 '+hit+' 条与“'+searchInput.value.trim()+'”相关的内容');
+      first.scrollIntoView({behavior:'smooth',block:'center'});
+    }else{
+      showToast('未找到相关内容，试试“水带”“绳索”“队员”等关键词');
+    }
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter')doSearch();});
+  searchInput.addEventListener('input',function(){
+    if(searchInput.value.trim()===''){
+      document.querySelectorAll('#storyGrid .card, #gear .gear-item, #people .person').forEach(function(el){el.style.display='';});
+    }
+  });
+
+  /* ---------- 故事筛选 ---------- */
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var storyCards=document.querySelectorAll('#storyGrid .card');
+  var emptyNote=document.getElementById('emptyNote');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      var f=btn.getAttribute('data-filter'),shown=0;
+      storyCards.forEach(function(card){
+        var ok=(f==='all'||card.getAttribute('data-tag')===f);
+        card.style.display=ok?'':'none';
+        if(ok)shown++;
+      });
+      emptyNote.classList.toggle('show',shown===0);
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var cnt=btn.querySelector('.cnt');
+      var liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var cur=liked?base+1:base;
+      cnt.textContent=cur;
+      showToast(liked?'已点赞，感谢支持记录团队':'已取消点赞');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏清单':'已取消收藏');
+    });
+  });
+
+  /* ---------- 评论展开 ---------- */
+  var commentBox=document.getElementById('commentBox');
+  var commentInput=document.getElementById('commentInput');
+  var commentList=document.getElementById('commentList');
+  document.querySelectorAll('.comment-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      commentBox.classList.add('show');
+      commentBox.scrollIntoView({behavior:'smooth',block:'center'});
+      commentInput.focus();
+    });
+  });
+  document.getElementById('commentCancel').addEventListener('click',function(){
+    commentBox.classList.remove('show');
+  });
+  document.getElementById('commentSubmit').addEventListener('click',function(){
+    var val=(commentInput.value||'').trim();
+    if(val.length<2){showToast('评论内容太短啦，至少写两个字符');return;}
+    var item=document.createElement('div');
+    item.className='comment-item';
+    var name=document.createElement('b');
+    name.textContent='本页访客';
+    item.appendChild(name);
+    item.appendChild(document.createTextNode('：'+val));
+    commentList.insertBefore(item,commentList.firstChild);
+    commentInput.value='';
+    showToast('评论已发布');
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* ---------- 订阅 ---------- */
+  var subForm=document.getElementById('subForm');
+  var subEmail=document.getElementById('subEmail');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var val=(subEmail.value||'').trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      subMsg.textContent='请填写有效的邮箱地址，方便我们发送更新提醒。';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent='订阅成功！下一封更新提醒将发送至 '+val;
+    subEmail.value='';
+    showToast('订阅成功');
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  function openModal(title,text){
+    modalTitle.textContent=title;
+    modalText.textContent=text;
+    modal.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click',function(){modal.classList.remove('show');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modal.classList.remove('show');});
+
+  /* ---------- 链接类操作 ---------- */
+  document.getElementById('copyLink').addEventListener('click',function(e){
+    e.preventDefault();
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制到剪贴板');},function(){showToast('请手动复制浏览器地址栏链接');});
+    }else{
+      showToast('请手动复制浏览器地址栏链接');
+    }
+  });
+  document.getElementById('shareLink').addEventListener('click',function(e){
+    e.preventDefault();
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }else{
+      showToast('已生成分享提示：复制本页链接发给同事或朋友');
+    }
+  });
+  document.getElementById('reportLink').addEventListener('click',function(e){
+    e.preventDefault();
+    openModal('内容反馈','如发现页面内容需要更新或存在描述偏差，请记录具体位置后提交反馈。记录团队会在三个工作日内复核。');
+  });
+  document.getElementById('submitLink').addEventListener('click',function(e){
+    e.preventDefault();
+    openModal('线索投稿','欢迎提交与训练、装备、救援复盘相关的真实线索。请在邮件中说明时间、地点与可核实的信息，我们会优先采纳并注明来源。');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "直男消防兵chinagav",
+  "alternateName": "直男消防兵chinagav 记录团队",
+  "url": "https://www.example.com/",
+  "description": "直男消防兵chinagav 官方站点，聚焦直男消防兵的训练日常、救援故事、装备科普与镜头记录，呈现硬核风格下的真实消防生活。",
+  "foundingDate": "2021",
+  "areaServed": "中国",
+  "knowsAbout": ["消防员日常", "火场扑救", "高空绳索救援", "水域搜索", "消防装备实测"],
+  "sameAs": ["https://www.example.com/stories","https://www.example.com/gear"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "直男消防兵chinagav",
+  "url": "https://www.example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
