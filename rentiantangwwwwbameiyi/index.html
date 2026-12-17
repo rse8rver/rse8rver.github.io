@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>任天堂wwww_任天堂Switch游戏合集_任天堂主机资讯</title>
+<meta name="description" content="任天堂wwww集合任天堂Switch游戏推荐、主机资讯与玩家社区，带来塞尔达、马力欧等任天堂wwww热门作品解析与选购指南。">
+<meta name="keywords" content="任天堂wwww,任天堂Switch,任天堂游戏,塞尔达传说,马力欧,Switch2">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#e60012;
+  --brand-dark:#b0000e;
+  --brand-soft:#fff1f0;
+  --ink:#1c2130;
+  --ink-soft:#4a5265;
+  --line:#e2e6ef;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --blue:#2a6fdb;
+  --yellow:#f5b800;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,33,48,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand)}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;background:var(--brand);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:900;flex:none;
+  box-shadow:0 4px 12px rgba(230,0,18,.35);
+}
+.main-nav{margin-left:auto}
+.nav-list{display:flex;gap:.35rem;align-items:center}
+.nav-list a{
+  padding:.5rem .85rem;border-radius:10px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;font-weight:600;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;padding:.5rem .7rem;border:1px solid var(--line);border-radius:10px;
+  font-size:1.1rem;line-height:1;background:#fff;
+}
+.header-cta{
+  padding:.55rem 1.1rem;border-radius:999px;background:var(--brand);color:#fff;
+  font-weight:700;font-size:.9rem;transition:transform .2s,background .2s;white-space:nowrap;
+}
+.header-cta:hover{background:var(--brand-dark);transform:translateY(-2px)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1c2130 0%,#2c3350 45%,#4a2a33 100%);
+  color:#fff;padding:4.5rem 0 4rem;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 20%,rgba(230,0,18,.5),transparent 55%),
+             radial-gradient(circle at 12% 85%,rgba(42,111,219,.45),transparent 50%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.4rem;font-size:.8rem;font-weight:700;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .85rem;border-radius:999px;margin-bottom:1.1rem;letter-spacing:.05em;
+}
+.hero h1{font-size:clamp(1.8rem,4.4vw,3rem);line-height:1.25;font-weight:900;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffc9cc}
+.hero p{margin-top:1.1rem;color:#d9deee;font-size:1.02rem;max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.75rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(230,0,18,.4)}
+.btn-primary:hover{transform:translateY(-3px);background:#ff1a2c}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-3px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2.4rem}
+.hero-stats div strong{display:block;font-size:1.5rem;font-weight:900;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#b9c0d8}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:var(--radius);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.hero-visual::after{
+  content:"";position:absolute;inset:-14px;border-radius:24px;
+  border:1px solid rgba(255,255,255,.22);pointer-events:none;
+}
+
+/* Sections */
+section{padding:4.2rem 0}
+.section-head{max-width:46rem;margin-bottom:2.4rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-soft);padding:.28rem .8rem;border-radius:999px;margin-bottom:.8rem;
+}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.15rem);line-height:1.3;font-weight:900}
+.section-head p{margin-top:.7rem;color:var(--ink-soft);font-size:1rem}
+
+/* About / features */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.3rem}
+.feature-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.feature-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#ffd0d3}
+.feature-ico{
+  width:2.9rem;height:2.9rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-size:1.35rem;margin-bottom:1rem;
+}
+.feature-card h3{font-size:1.08rem;font-weight:800;margin-bottom:.5rem}
+.feature-card p{font-size:.93rem;color:var(--ink-soft)}
+
+/* Filter + search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.8rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.45rem 1.05rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.9rem;font-weight:600;color:var(--ink-soft);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(230,0,18,.28)}
+.search-box{display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;background:#fff}
+.search-box input{border:none;outline:none;font-size:.92rem;width:11rem;background:transparent;color:var(--ink)}
+.search-box span{color:var(--ink-soft);font-size:1rem}
+
+/* Game cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s;
+}
+.card:hover{transform:translateY(-7px);box-shadow:var(--shadow)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe4ef}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(28,33,48,.82);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .65rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.fav-btn{
+  position:absolute;top:.7rem;right:.7rem;width:2.2rem;height:2.2rem;border-radius:50%;
+  background:rgba(255,255,255,.92);display:grid;place-items:center;font-size:1rem;
+  transition:transform .2s,background .2s;box-shadow:0 4px 12px rgba(0,0,0,.18);
+}
+.fav-btn:hover{transform:scale(1.12)}
+.fav-btn[aria-pressed="true"]{background:var(--brand);color:#fff}
+.card-body{padding:1.25rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body h3{font-size:1.08rem;font-weight:800;line-height:1.4}
+.card-body p{font-size:.92rem;color:var(--ink-soft)}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.8rem;border-top:1px dashed var(--line)}
+.card-foot small{color:#7d8699;font-size:.82rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.34rem .8rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:700;font-size:.84rem;
+  transition:transform .18s,background .2s;
+}
+.like-btn:hover{transform:scale(1.06)}
+.like-btn[data-liked="true"]{background:var(--brand);color:#fff}
+.empty{grid-column:1/-1;text-align:center;padding:2.5rem;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Timeline / news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.3rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.news-item:hover{transform:translateX(5px);box-shadow:var(--shadow)}
+.news-date{
+  width:4rem;height:4rem;border-radius:12px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:900;line-height:1.1;text-align:center;flex:none;
+}
+.news-date small{display:block;font-size:.68rem;font-weight:700;letter-spacing:.06em}
+.news-date b{font-size:1.25rem}
+.news-item h3{font-size:1.02rem;font-weight:800;margin-bottom:.2rem}
+.news-item p{font-size:.9rem;color:var(--ink-soft)}
+.news-item time{font-size:.82rem;color:#7d8699;white-space:nowrap}
+
+/* Guide / two column */
+.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.guide-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.guide-copy h2{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:900;line-height:1.32;margin-bottom:1rem}
+.guide-copy p{color:var(--ink-soft);margin-bottom:.9rem;font-size:.98rem}
+.check-list{display:grid;gap:.55rem;margin-top:1.2rem}
+.check-list li{display:flex;gap:.6rem;font-size:.94rem;color:var(--ink)}
+.check-list li::before{content:"✔";color:var(--brand);font-weight:900;flex:none}
+
+/* FAQ */
+.faq{display:grid;gap:.85rem;max-width:56rem}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1.05rem 1.3rem;font-weight:700;font-size:1rem;text-align:left;transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{color:var(--brand);font-size:1.3rem;font-weight:900;transition:transform .25s;flex:none}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.3rem}
+.faq-item.open .faq-a{max-height:20rem;padding-bottom:1.15rem}
+.faq-a p{font-size:.93rem;color:var(--ink-soft)}
+
+/* Comment section */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+.comment-box h3{font-size:1.1rem;font-weight:800;margin-bottom:1rem}
+.comment-form{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.comment-form input{flex:1;min-width:12rem;padding:.65rem .95rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;outline:none;font-family:inherit}
+.comment-form input:focus{border-color:var(--brand)}
+.comment-form button{padding:.65rem 1.3rem;border-radius:10px;background:var(--brand);color:#fff;font-weight:700;font-size:.92rem}
+.comment-form button:hover{background:var(--brand-dark)}
+.comment-list{display:grid;gap:1rem}
+.comment{display:flex;gap:.9rem}
+.avatar{width:2.4rem;height:2.4rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--blue));color:#fff;display:grid;place-items:center;font-weight:800;flex:none;font-size:.9rem}
+.comment-body{flex:1}
+.comment-body strong{font-size:.95rem}
+.comment-body time{font-size:.78rem;color:#7d8699;margin-left:.5rem}
+.comment-body p{font-size:.92rem;color:var(--ink-soft);margin-top:.25rem}
+
+/* Copy toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:1.15rem;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(230,0,18,.4);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px)}
+
+/* Footer */
+.site-footer{background:#1c2130;color:#c3cadc;padding:3.5rem 0 1.8rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.footer-grid h4{color:#fff;font-size:.98rem;font-weight:800;margin-bottom:.9rem}
+.footer-grid p,.footer-grid a{font-size:.9rem;color:#9aa3bb}
+.footer-grid a:hover{color:#fff}
+.footer-links{display:grid;gap:.55rem}
+.footer-brand{display:flex;align-items:center;gap:.55rem;font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:.8rem}
+.footer-bottom{
+  margin-top:2.6rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#8b93ab;
+}
+.copy-link{color:#ffb3b8;font-weight:700;cursor:pointer}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero{padding:3.4rem 0 3rem}
+  .guide-grid{grid-template-columns:1fr;gap:1.8rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-cta{display:none}
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(28,33,48,.1);display:none;padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column;align-items:stretch;gap:.2rem}
+  .nav-list a{padding:.75rem .6rem;font-size:1rem}
+  section{padding:3rem 0}
+  .hero h1{font-size:1.75rem}
+  .hero-stats{gap:1.2rem}
+  .hero-stats div strong{font-size:1.25rem}
+  .news-item{grid-template-columns:auto 1fr;gap:.8rem}
+  .news-item time{grid-column:1/-1;justify-self:start}
+  .search-box input{width:7.5rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .cards{grid-template-columns:1fr}
+  .comment-form input{min-width:100%}
+  .comment-form button{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="任天堂wwww 首页">
+      <span class="logo-mark" aria-hidden="true">W</span>
+      <span>任天堂wwww</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#games">游戏精选</a></li>
+        <li><a href="#news">主机资讯</a></li>
+        <li><a href="#guide">选购指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">玩家社区</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#community">加入玩家社区</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-badge">★ 任天堂玩家内容基地</span>
+      <h1>任天堂wwww：把每一次<em>握持、开箱与通关</em>都玩得尽兴</h1>
+      <p>任天堂wwww 是一个面向中文玩家的任天堂内容集合：从 Switch 与 Switch 2 主机资讯、塞尔达传说与马力欧等第一方作品解析，到配件挑选、会员福利和玩家日常打卡，我们把这些细碎而真实的体验，整理成可以直接用上的内容。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#games">看游戏精选 →</a>
+        <a class="btn btn-ghost" href="#guide">主机选购指南</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>120+</strong><span>收录任天堂游戏条目</span></div>
+        <div><strong>36</strong><span>期主机与配件评测</span></div>
+        <div><strong>8,600+</strong><span>玩家社区打卡记录</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=900&q=80" alt="玩家手持任天堂Switch主机，屏幕显示马力欧游戏画面" width="900" height="600" loading="eager">
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">为什么关注任天堂wwww</span>
+      <h2>把任天堂第一方作品与日常游玩串成一条线</h2>
+      <p>我们不做空泛的站队式评论。任天堂wwww 关注的是玩家真正会在意的东西：什么时候值得买新主机、哪一款游戏适合周末合家欢、掌机模式的续航到底够不够一节地铁通勤。</p>
+    </div>
+    <div class="features">
+      <article class="feature-card">
+        <div class="feature-ico" aria-hidden="true">🎮</div>
+        <h3>第一方新作首发追踪</h3>
+        <p>塞尔达传说、马力欧、宝可梦、斯普拉遁等作品，从直面会曝光到试玩实录，按时间线整理，方便你快速判断是否预购。</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-ico" aria-hidden="true">🕹️</div>
+        <h3>主机与配件横评</h3>
+        <p>Switch OLED、Lite 与 Switch 2 的屏幕、手柄、散热和存储扩展逐项对比，帮你在预算内选到合适的那一台。</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-ico" aria-hidden="true">👨‍👩‍👧</div>
+        <h3>家庭与本地联机</h3>
+        <p>哪些作品适合四人同屏？Joy-Con 组合怎么分给两个人？我们把本地联机的实际人数、难度和时长都写清楚。</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-ico" aria-hidden="true">💬</div>
+        <h3>玩家真实体验</h3>
+        <p>社区里每天都在更新通关感受、存档心得与二手配件转让信息，让你的判断不只来自官方宣传片。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="games">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">游戏精选</span>
+      <h2>任天堂wwww 本季推荐：值得放进卡槽的十款作品</h2>
+      <p>按类型筛选，或者直接搜索游戏名。点击心形即可收藏，点赞数会实时更新，帮你把想玩的先记下来。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="chips" role="group" aria-label="按类型筛选游戏">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="adventure" aria-pressed="false">冒险探索</button>
+        <button class="chip" data-filter="party" aria-pressed="false">派对同乐</button>
+        <button class="chip" data-filter="racing" aria-pressed="false">竞速运动</button>
+        <button class="chip" data-filter="rpg" aria-pressed="false">角色扮演</button>
+      </div>
+      <label class="search-box">
+        <span aria-hidden="true">🔍</span>
+        <input type="search" id="gameSearch" placeholder="搜索任天堂游戏…" aria-label="搜索任天堂游戏">
+      </label>
+    </div>
+
+    <div class="cards" id="gameGrid">
+      <article class="card" data-cat="adventure" data-name="塞尔达传说 王国之泪">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=80" alt="塞尔达传说王国之泪游戏画面，描绘海拉鲁空岛探索场景" width="700" height="440" loading="lazy">
+          <span class="card-tag">冒险探索</span>
+          <button class="fav-btn" aria-pressed="false" aria-label="收藏塞尔达传说 王国之泪">♡</button>
+        </div>
+        <div class="card-body">
+          <h3>塞尔达传说 王国之泪</h3>
+          <p>天空、地面与地底三层结构的开放世界，把“自由解决谜题”推到新高度。建造与回溯能力让每个路口都有多种答案。</p>
+          <div class="card-foot">
+            <small>约 60 小时主线</small>
+            <button class="like-btn" data-liked="false" data-count="1286">👍 <span>1286</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="party" data-name="马力欧派对 超级巨星">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=700&q=80" alt="马力欧派对超级巨星多人同屏小游戏画面，四位角色同台竞技" width="700" height="440" loading="lazy">
+          <span class="card-tag">派对同乐</span>
+          <button class="fav-btn" aria-pressed="false" aria-label="收藏马力欧派对 超级巨星">♡</button>
+        </div>
+        <div class="card-body">
+          <h3>马力欧派对 超级巨星</h3>
+          <p>把 N64 与 GameCube 时代的经典棋盘重新收拾出来，规则简单、节奏快，客厅四人同屏几乎不会冷场。</p>
+          <div class="card-foot">
+            <small>每局 30–60 分钟</small>
+            <button class="like-btn" data-liked="false" data-count="874">👍 <span>874</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="racing" data-name="马力欧卡丁车8 豪华版">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=700&q=80" alt="马力欧卡丁车8豪华版竞速画面，赛车漂移过弯" width="700" height="440" loading="lazy">
+          <span class="card-tag">竞速运动</span>
+          <button class="fav-btn" aria-pressed="false" aria-label="收藏马力欧卡丁车8 豪华版">♡</button>
+        </div>
+        <div class="card-body">
+          <h3>马力欧卡丁车8 豪华版</h3>
+          <p>48 条赛道加上完整道具平衡，手残玩家也能靠运气拿前三。本地双人分屏与在线联机都很稳定。</p>
+          <div class="card-foot">
+            <small>单局 3 分钟</small>
+            <button class="like-btn" data-liked="false" data-count="1502">👍 <span>1502</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="rpg" data-name="宝可梦 朱紫">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=80" alt="宝可梦朱紫开放世界冒险画面，训练家与宝可梦同行" width="700" height="440" loading="lazy">
+          <span class="card-tag">角色扮演</span>
+          <button class="fav-btn" aria-pressed="false" aria-label="收藏宝可梦 朱紫">♡</button>
+        </div>
+        <div class="card-body">
+          <h3>宝可梦 朱紫</h3>
+          <p>开放区域让收集路线更自由，四人联机与朋友一起赶路、交换、打团体战，是目前宝可梦系列里最热闹的一作。</p>
+          <div class="card-foot">
+            <small>约 40 小时主线</small>
+            <button class="like-btn" data-liked="false" data-count="1130">👍 <span>1130</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="adventure" data-name="银河战士 生存恐惧">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=700&q=80" alt="银河战士生存恐惧横版探索画面，装甲角色穿越机械通道" width="700" height="440" loading="lazy">
+          <span class="card-tag">冒险探索</span>
+          <button class="fav-btn" aria-pressed="false" aria-label="收藏银河战士 生存恐惧">♡</button>
+        </div>
+        <div class="card-body">
+          <h3>银河战士 生存恐惧</h3>
+          <p>紧张感拿捏得很准：被追逐时的压迫感与拿到新能力后的爽快交替出现，适合喜欢横版探索的玩家。</p>
+          <div class="card-foot">
+            <small>约 12 小时</small>
+            <button class="like-btn" data-liked="false" data-count="691">👍 <span>691</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="party" data-name="斯普拉遁3">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=700&q=80" alt="斯普拉遁3墨水涂地对战画面，玩家队伍在多色墨水中交火" width="700" height="440" loading="lazy">
+          <span class="card-tag">派对同乐</span>
+          <button class="fav-btn" aria-pressed="false" aria-label="收藏斯普拉遁3">♡</button>
+        </div>
+        <div class="card-body">
+          <h3>斯普拉遁3</h3>
+          <p>四人对四人的涂地模式节奏极快，输赢常常在最后三十秒反转。装备与武器搭配的深度也留给了长期玩家。</p>
+          <div class="card-foot">
+            <small>单局 3 分钟</small>
+            <button class="like-btn" data-liked="false" data-count="1348">👍 <span>1348</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="rpg" data-name="异度神剑3">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=700&q=80" alt="异度神剑3角色立绘与开阔原野场景" width="700" height="440" loading="lazy">
+          <span class="card-tag">角色扮演</span>
+          <button class="fav-btn" aria-pressed="false" aria-label="收藏异度神剑3">♡</button>
+        </div>
+        <div class="card-body">
+          <h3>异度神剑3</h3>
+          <p>六人小队作战系统让战斗像在指挥一支完整班表，搭配大量支线剧情，是 Switch 上少见的厚重叙事作品。</p>
+          <div class="card-foot">
+            <small>约 80 小时</small>
+            <button class="like-btn" data-liked="false" data-count="742">👍 <span>742</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="adventure" data-name="皮克敏4">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=80" alt="皮克敏4花园探索画面，小队在草地中搬运物体" width="700" height="440" loading="lazy">
+          <span class="card-tag">冒险探索</span>
+          <button class="fav-btn" aria-pressed="false" aria-label="收藏皮克敏4">♡</button>
+        </div>
+        <div class="card-body">
+          <h3>皮克敏4</h3>
+          <p>把后院变成巨大的探索地图，用不同能力的皮克敏分工搬运、破障。难度曲线友好，很适合作亲子共玩。</p>
+          <div class="card-foot">
+            <small>约 25 小时</small>
+            <button class="like-btn" data-liked="false" data-count="518">👍 <span>518</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="racing" data-name="任天堂明星大乱斗 特别版">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=700&q=80" alt="任天堂明星大乱斗特别版舞台对战画面，多名角色同场" width="700" height="440" loading="lazy">
+          <span class="card-tag">竞速运动</span>
+          <button class="fav-btn" aria-pressed="false" aria-label="收藏任天堂明星大乱斗 特别版">♡</button>
+        </div>
+        <div class="card-body">
+          <h3>任天堂明星大乱斗 特别版</h3>
+          <p>收录角色数量可观，简单规则即可上手，深挖又需要熟悉每个角色的帧数。聚会和线上排位都能玩得下去。</p>
+          <div class="card-foot">
+            <small>单局 3–7 分钟</small>
+            <button class="like-btn" data-liked="false" data-count="965">👍 <span>965</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="party" data-name="动物森友会">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=80" alt="动物森友会岛屿生活场景，玩家布置自己的小屋与庭院" width="700" height="440" loading="lazy">
+          <span class="card-tag">派对同乐</span>
+          <button class="fav-btn" aria-pressed="false" aria-label="收藏动物森友会">♡</button>
+        </div>
+        <div class="card-body">
+          <h3>动物森友会</h3>
+          <p>没有输赢的游戏，适合每天上线十五分钟浇水收菜。联网去朋友的岛交换家具，是最轻松的社交方式。</p>
+          <div class="card-foot">
+            <small>每日 15 分钟</small>
+            <button class="like-btn" data-liked="false" data-count="1404">👍 <span>1404</span></button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty" id="emptyTip" hidden>没有找到匹配的作品，试试换一个关键词，或点击“全部”查看所有推荐。</p>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">主机资讯</span>
+      <h2>任天堂wwww 编辑室：近期值得留意的动态</h2>
+      <p>主机固件、会员服务、配件补货与线下活动，按日期排列，方便你快速扫一遍。</p>
+    </div>
+    <div class="news-list">
+      <article class="news-item">
+        <div class="news-date"><small>DEC</small><b>02</b></div>
+        <div>
+          <h3>Switch 2 向下兼容确认，老卡带可直接读取</h3>
+          <p>官方口径已经明确：实体卡带与数字版游戏在 Switch 2 上可继续使用，存档迁移以账户绑定方式完成，玩家无需重复购买。</p>
+        </div>
+        <time datetime="2026-12-02">2026-12-02</time>
+      </article>
+      <article class="news-item">
+        <div class="news-date"><small>NOV</small><b>28</b></div>
+        <div>
+          <h3>Joy-Con 漂移维修延长受理，寄修流程更简化</h3>
+          <p>针对摇杆漂移问题，服务中心新增线上登记入口，提交序列号后可直接预约邮寄，回寄周期约五个工作日。</p>
+        </div>
+        <time datetime="2026-11-28">2026-11-28</time>
+      </article>
+      <article class="news-item">
+        <div class="news-date"><small>NOV</small><b>21</b></div>
+        <div>
+          <h3>任天堂在线会员年末活动：联机与经典作品库同步加量</h3>
+          <p>延续订阅的玩家可领取限定头像素材，联机服务在高峰期扩容，热门竞技作品的匹配等待时间明显缩短。</p>
+        </div>
+        <time datetime="2026-11-21">2026-11-21</time>
+      </article>
+      <article class="news-item">
+        <div class="news-date"><small>NOV</small><b>15</b></div>
+        <div>
+          <h3>任天堂wwww 读者票选：年度最想重制的旧作公布</h3>
+          <p>社区投票持续两周，最终结果集中在几款掌机时代的经典作品上，编辑室会围绕榜单做一期专题复盘。</p>
+        </div>
+        <time datetime="2026-11-15">2026-11-15</time>
+      </article>
+      <article class="news-item">
+        <div class="news-date"><small>NOV</small><b>08</b></div>
+        <div>
+          <h3>掌机续航实测更新：高亮度下连续游玩时间差异明显</h3>
+          <p>三款机型在相同亮度与音量条件下对比，屏幕材质与芯片调度带来的耗电差异，在长时间游玩时体现得更清楚。</p>
+        </div>
+        <time datetime="2026-11-08">2026-11-08</time>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap guide-grid">
+    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" alt="任天堂Switch主机与配件摆放整齐，便于对比选购" width="800" height="560" loading="lazy">
+    <div class="guide-copy">
+      <span class="eyebrow">选购指南</span>
+      <h2>新手买任天堂主机前，先弄清这四件事</h2>
+      <p>很多人纠结的其实不是“买不买”，而是“买哪一台、买哪几款游戏”。任天堂wwww 把最影响体验的几个判断点整理成清单，照着走一遍基本不会踩坑。</p>
+      <p>第一是使用场景：经常带出门就优先考虑轻便与保护壳，固定接电视则要留意底座散热与手柄握感。第二是游玩人数，本地多人同屏需要额外手柄，派对类作品的体验差距往往就在这里。</p>
+      <ul class="check-list">
+        <li>确认是否长期联机，决定在线会员与存储卡容量</li>
+        <li>按常玩类型挑游戏：冒险探索、派对同乐、竞速运动、角色扮演优先级不同</li>
+        <li>配件先买保护壳与便携包，贴膜与摇杆帽按手感后再补</li>
+        <li>关注实体卡带与数字版差价，热门作品二手流通性通常更好</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于任天堂wwww 与任天堂主机的问答</h2>
+      <p>点击问题展开答案，涵盖账号、联机、存储与本地多人等高频疑问。</p>
+    </div>
+    <div class="faq">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">任天堂wwww 收录的游戏会随版本更新吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>会定期更新。每当有新作发售、版本补丁或玩法调整，编辑室会同步修订条目中的时长、难度与联机说明，保证推荐内容与当前版本一致。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">没有在线会员，能和朋友本地联机吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。派对同乐、竞速运动等作品在本地同屏时不需要在线会员，但需要足够的 Joy-Con 或手柄；仅在线模式与部分云存档功能需要会员订阅。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">存储空间不足，优先删游戏还是买存储卡？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>常玩的角色扮演与冒险探索作品体积较大，建议直接加装高速存储卡；通关后短期不会再玩的游戏可以先归档，实体卡带则只占少量安装空间。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">摇杆漂移怎么办，能自己处理吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>先尝试清洁摇杆根部并校准，仍无改善再走官方维修渠道。自行拆修有损坏卡扣的风险，保修期内建议优先选择官方寄修。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">掌机模式的续航，怎么判断够不够日常通勤？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>以中等亮度、关闭自动亮度为基准，多数游戏可支撑一次往返通勤；画质负载较高的作品建议随身带移动电源，或把亮度调低一档。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="community">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">玩家社区</span>
+      <h2>留下你的通关记录与一句话点评</h2>
+      <p>任天堂wwww 的评论区不追求长篇大论，一句话说说你卡在哪一关、哪款作品最想推荐给朋友，就很有用。</p>
+    </div>
+    <div class="comment-box">
+      <h3>最新玩家留言</h3>
+      <form class="comment-form" id="commentForm">
+        <input type="text" id="commentName" placeholder="你的昵称" aria-label="昵称" maxlength="16" required>
+        <input type="text" id="commentText" placeholder="说说你最近的游玩感受…" aria-label="留言内容" maxlength="120" required>
+        <button type="submit">发布留言</button>
+      </form>
+      <div class="comment-list" id="commentList">
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">阿</div>
+          <div class="comment-body">
+            <strong>阿丞</strong><time datetime="2026-12-02">12-02</time>
+            <p>周末和侄子打马力欧派对，四局没到就笑得停不下来。任天堂wwww 的小游戏时长标注挺准的。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">小</div>
+          <div class="comment-body">
+            <strong>小满</strong><time datetime="2026-12-01">12-01</time>
+            <p>塞尔达传说 王国之泪玩到一百小时还在造载具，探索自由度高得离谱，建议预留整块时间再开。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">老</div>
+          <div class="comment-body">
+            <strong>老K</strong><time datetime="2026-11-30">11-30</time>
+            <p>按选购指南先买了保护壳和便携包，通勤党确实更省心。摇杆帽是后来才补的，手感区别不大。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="logo-mark" aria-hidden="true">W</span>任天堂wwww</div>
+        <p>面向中文玩家的任天堂内容站，专注游戏推荐、主机资讯与配件选购，让每次开机都更有目的。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <div class="footer-links">
+          <a href="#games">游戏精选</a>
+          <a href="#news">主机资讯</a>
+          <a href="#guide">选购指南</a>
+        </div>
+      </div>
+      <div>
+        <h4>玩家服务</h4>
+        <div class="footer-links">
+          <a href="#faq">常见问题</a>
+          <a href="#community">玩家社区</a>
+          <a href="#top">回到首页</a>
+        </div>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <div class="footer-links">
+          <a href="#community">提交游玩心得</a>
+          <a href="#footer">合作与投稿</a>
+          <span class="copy-link" id="copyLink" role="button" tabindex="0">复制本页链接</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 任天堂wwww · 任天堂Switch游戏与主机资讯</span>
+      <span>内容仅供参考，产品信息以官方公布为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "任天堂wwww",
+  "url": "https://www.nintendo-wwww.example/",
+  "description": "任天堂wwww集合任天堂Switch游戏推荐、主机资讯与玩家社区，带来塞尔达、马力欧等任天堂wwww热门作品解析与选购指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "任天堂wwww",
+    "logo": "https://www.nintendo-wwww.example/logo.png"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.nintendo-wwww.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',String(open));
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#gameGrid .card');
+  var searchInput=document.getElementById('gameSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=activeFilter==='all'||card.dataset.cat===activeFilter;
+      var kwOk=!kw||card.dataset.name.toLowerCase().indexOf(kw)>-1;
+      var ok=catOk&&kwOk;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyTip.hidden=shown>0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.dataset.liked==='true';
+      var count=parseInt(btn.dataset.count,10);
+      count=liked?count-1:count+1;
+      btn.dataset.count=count;
+      btn.dataset.liked=String(!liked);
+      btn.querySelector('span').textContent=count;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',String(!on));
+      btn.textContent=on?'♡':'♥';
+      showToast(on?'已取消收藏':'已加入收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',String(open));
+    });
+  });
+
+  /* 评论提交 */
+  var form=document.getElementById('commentForm');
+  var list=document.getElementById('commentList');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('commentName').value.trim();
+    var text=document.getElementById('commentText').value.trim();
+    if(!name||!text)return;
+    var div=document.createElement('div');
+    div.className='comment';
+    var initial=name.charAt(0);
+    var now=new Date();
+    var mm=String(now.getMonth()+1).padStart(2,'0');
+    var dd=String(now.getDate()).padStart(2,'0');
+    div.innerHTML='<div class="avatar" aria-hidden="true">'+initial+'</div>'+
+      '<div class="comment-body"><strong>'+escapeHtml(name)+'</strong><time datetime="2026-12-03">'+mm+'-'+dd+'</time>'+
+      '<p>'+escapeHtml(text)+'</p></div>';
+    list.insertBefore(div,list.firstChild);
+    form.reset();
+    showToast('留言已发布，感谢分享');
+  });
+
+  function escapeHtml(s){
+    return s.replace(/[&<>"']/g,function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 复制链接 */
+  var copyLink=document.getElementById('copyLink');
+  function doCopy(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+      catch(err){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  }
+  copyLink.addEventListener('click',doCopy);
+  copyLink.addEventListener('keydown',function(e){
+    if(e.key==='Enter'||e.key===' '){e.preventDefault();doCopy();}
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
